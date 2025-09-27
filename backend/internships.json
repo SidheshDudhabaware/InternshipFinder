@@ -1,0 +1,32 @@
+[
+    {
+    "title": "Data Science Intern",
+    "company": "XYZ Analytics",
+    "location": "Remote",
+    "skills_required": ["Python", "Pandas", "Machine Learning", "SQL"]
+    },
+    {
+    "title": "Frontend Engineer Intern",
+    "company": "Spark Labs",
+    "location": "Bengaluru",
+    "skills_required": ["React", "JavaScript", "HTML", "CSS"]
+    },
+    {
+    "title": "Backend Developer Intern",
+    "company": "ByteTree",
+    "location": "Hyderabad",
+    "skills_required": ["Node.js", "Express", "MongoDB", "JavaScript"]
+    },
+    {
+    "title": "ML Research Intern",
+    "company": "DeepThink",
+    "location": "Remote",
+    "skills_required": ["Python", "PyTorch", "Machine Learning", "Deep Learning"]
+    },
+    {
+    "title": "Fullstack Intern",
+    "company": "BuildRight",
+    "location": "Pune",
+    "skills_required": ["React", "Node.js", "SQL"]
+    }
+]
